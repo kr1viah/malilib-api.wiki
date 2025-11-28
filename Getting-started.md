@@ -104,6 +104,14 @@ static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C", 
 ```
 Then, pressing B and then C in game will open the config menu.
 
+## Slow start
+If you want more control, you can do the following at mod init:
+```java
+String modId = "mod-id";
+MalilibApi.registerMod(modId, "Mod name", new ConfigHandler(modId), new InputHandler(modId));
+```
+Then, override any method in ConfigHandler (preferrably or `saveAdditionalData` or `loadAdditionalData`) or InputHandler.
+
 ## Examples
 
 For examples, see [kr1v-utils](https://github.com/kr1viah/kr1v-utils/tree/c4d7b5e7e3193a0a175019147396d123f3736135/src/client/java/kr1v/kr1vUtils/client/config/configs).
