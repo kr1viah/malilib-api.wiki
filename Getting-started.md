@@ -1,0 +1,99 @@
+# Installing
+
+###### Note: Currently only 1.21.5 is supported.
+
+First, you will need to add JitPack as a repository:
+```groovy
+repositories {
+    maven {
+        name = "JitPack"
+        url = "https://jitpack.io"
+    }
+}
+```
+
+Then, add malilib and malilib-api as dependencies:
+```groovy
+dependencies {
+    modImplementation "com.github.sakura-ryoko:malilib:LTS~1.21.5-SNAPSHOT"
+    modImplementation "com.github.kr1viah:malilib-api:master-SNAPSHOT"
+    annotationProcessor "com.github.kr1viah:malilib-api:master-SNAPSHOT"
+}
+```
+
+# Why Malilib?
+Malilib provides a fantastic keybind/hotkey system. The user can bind up to 5 keys to the same config. The user has the ability to:
+* Activate on press/release/both
+* Use in-game/gui/any
+* Allow empty keybind (if the keybind is empty, malilib will always consider it to be pressed)
+* Allow extra keys
+  - For example, if you have a keybind that is CTRL + Z, and this is disabled, pressing A, CTRL and Z in that order will not activate the keybind.
+* Order sensitive
+* Exclusive
+* Cancel further processing
+
+# Why Malilib api?
+I found that Malilib was quite difficult to get into, and a lot of code in between mods like tweakeroo, minihud and litematica that is related to the config system was the same. With this, there is absolutely no boilerplate.
+
+# Why not make a pull request for Malilib?
+Malilib is in the middle of a rewrite. Also, this mod is not able to be used on itself.
+
+# Getting started
+
+###### Note: if something doesn't have a description and it is not clear what it is, I also have no idea what it's for, and chances are you won't ever use it)
+
+Malilib provides several config options:
+* Booleans (`ConfigBoolean`)
+* Booleans with hotkey (`ConfigBooleanHotkeyed` or `ConfigBooleanPlus`)
+  - Note: if you use `ConfigBooleanPlus`, triggering the hotkey will automatically toggle the boolean value.
+* Colors (`ConfigColor`)
+* Doubles (`ConfigDouble` or `ConfigDoublePlus`)
+* Floats (`ConfigFloat`)
+* Hotkeys (`ConfigHotkey` or `ConfigHotkeyPlus`)
+* Integers (`ConfigInteger` or `ConfigIntegerPlus`)
+* Strings (`ConfigString` or `ConfigStringPlus`)
+* Color lists (`ConfigColorList`)
+  - A list of colors.
+* Locked lists (`ConfigLockedList`)
+* Option lists (`ConfigOptionList`)
+* String lists (`ConfigStringList` or `ConfigStringListPlus`)
+  - A list of strings.
+
+Additionally, Malilib api provides some extras:
+* Button (`ConfigButton`)
+  - Button. Is not really a config type, but allows for things like batch resetting configs, or reloading something, or anything really.
+* Label (`ConfigLabel` or `@Label`)
+  - Inserts a label.
+
+### What's with the ...Plus classes?
+Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanPlus("Name")` to achieve the same thing.
+
+### Why don't all configs have Plus classes?
+I haven't used them, so you probably don't either. That or they're too complex to have a Plus for (For example, where any default value doesn't make sense)
+
+### How do I access the values that these store?
+By doing `BOOLEAN.getBooleanValue()`, or `INTEGER.getIntegerValue()`. Basically what makes sense. Will always be `get ... Value()`
+
+## Quickstart
+To get started, all you need is a single @Config class:
+```java
+@Config("Malilib api test")
+public class ConfigClass) {
+}
+```
+That's it! Now you can insert for example a ConfigBooleanPlus:
+```java
+public static final ConfigBooleanPlus BOOLEAN = new ConfigBooleanPlus("Test boolean");
+```
+And it will show up in game:
+<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/b19a3b47-870c-4c70-84f5-c2b745f5e7b6" />
+
+### But how do I open the config screen?
+You could do something like:
+```java
+static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C", (keyAction, iKeybind) -> {
+    MalilibApi.openScreenFor("Malilib api test"); // opens the screen
+    return true; // return true if pressing the hotkey did something, otherwise false.
+});
+```
+Then, pressing B and then C in game will open the config menu.
