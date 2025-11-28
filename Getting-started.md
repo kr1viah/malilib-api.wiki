@@ -86,7 +86,8 @@ That's it! Now you can insert for example a ConfigBooleanPlus:
 public static final ConfigBooleanPlus BOOLEAN = new ConfigBooleanPlus("Test boolean");
 ```
 And it will show up in game:
-<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/b19a3b47-870c-4c70-84f5-c2b745f5e7b6" />
+
+<img width="812" height="210" alt="image" src="https://github.com/user-attachments/assets/e509364f-cdbf-4acb-b375-20f6c2427a18" />
 
 ### But how do I open the config screen?
 You could do something like:
