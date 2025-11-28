@@ -97,3 +97,7 @@ static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C", 
 });
 ```
 Then, pressing B and then C in game will open the config menu.
+
+## Examples
+
+For examples, see [kr1v-utils](https://github.com/kr1viah/kr1v-utils/tree/c4d7b5e7e3193a0a175019147396d123f3736135/src/client/java/kr1v/kr1vUtils/client/config/configs).
