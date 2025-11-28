@@ -20,6 +20,11 @@ dependencies {
     annotationProcessor "com.github.kr1viah:malilib-api:master-SNAPSHOT"
 }
 ```
+Lastly, add malilib and malilib-api to your fabric.mod.json under `depends`:
+```json
+    "malilib": "*",
+    "malilib-api": "*"
+```
 
 # Why Malilib?
 Malilib provides a fantastic keybind/hotkey system. The user can bind up to 5 keys to the same config. The user has the ability to:
