@@ -74,7 +74,7 @@ Additionally, Malilib api provides some extras:
 Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanPlus("Name")` to achieve the same thing.
 
 ### Why don't all configs have Plus classes?
-I haven't used them, so you probably don't either. That or they're too complex to have a Plus for (For example, where any default value doesn't make sense)
+I haven't used them, so you probably don't either. That or they're too complex to have a Plus for (For example, where any preset default value doesn't make sense)
 
 ### How do I access the values that these store?
 By doing `BOOLEAN.getBooleanValue()`, or `INTEGER.getIntegerValue()`. Basically what makes sense. Will always be `get ... Value()`

@@ -7,12 +7,14 @@
   - Defines the tab name. Defaults to the same as the class name.
 * `defaultEnabled`:
   - Dictates for ConfigBooleanPlus configs what should be the default value if not specified. Defaults to true.
+* `order`:
+  - Definest in which order the tab should show up in in the GUI. If there are 2 tabs with the same order, alphabetical order will be used. Defaults to 1000
 
 `@PopupConfig` (Inner class annotation):
 * `name`:
   - Name of the config. Defaults to the same as the class name.
 * `buttonName`:
-  - Name of the button. Defaults to `Edit ` plus the class name.
+  - Name of the button. Defaults to `"Edit "` +  the class name.
 * `defaultEnabled`
   - See `@Config`'s `defaultEnabled`.
 * `width`:
@@ -35,7 +37,7 @@ Will look like this:
 <img width="785" height="95" alt="image" src="https://github.com/user-attachments/assets/8b01c567-63ff-4f8c-aec3-e6ad26a9567b" />
 
 * `value`:
-  - Defines what the label should display as. Defaults to "", which acts as a newline basically.
+  - Defines what the label should display as. Defaults to "", which acts as a newline.
 
 `@Marker`:
 Marks a point in the config. See `@Extras`
