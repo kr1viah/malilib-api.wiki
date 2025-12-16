@@ -1,6 +1,6 @@
 # Installing
 
-###### Note: Currently only 1.21.5 is supported.
+Note: Currently only 1.21.5 is supported.
 
 First, you will need to add JitPack as a repository:
 ```groovy
@@ -45,7 +45,7 @@ Malilib is in the middle of a rewrite. Also, this mod is not able to be used on 
 
 # Getting started
 
-###### Note: if something doesn't have a description and it is not clear what it is, I also have no idea what it's for, and chances are you won't ever use it)
+Note: if something doesn't have a description and it is not clear what it is, I also have no idea what it's for, and chances are you won't ever use it.
 
 Malilib provides several config options:
 * Booleans (`ConfigBoolean`)
@@ -107,7 +107,7 @@ Then, pressing B and then C in game will open the config menu.
 ## Slow start
 If you want more control, you can do the following at mod init:
 ```java
-String modId = "mod-id";
+String modId = "mod-id"; // note: you should use the same string as in your @Config anotations
 MalilibApi.registerMod(modId, "Mod name", new ConfigHandler(modId), new InputHandler(modId));
 ```
 Then, override any method in ConfigHandler (preferrably or `saveAdditionalData` or `loadAdditionalData`) or InputHandler.
