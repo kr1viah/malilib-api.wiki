@@ -1,0 +1,17 @@
+# MalilibApi
+
+This class provides some methods for more control over your config.
+
+### `registerMod()`
+Note: should be called at mod init, and no later.
+
+**This does not need to be called**. Malilib Api will automatically register your mod. Only use this method if you want a different name from your internal id, or if you want a custom ConfigHandler and or InputHandler.
+
+### `openScreenFor()`
+Opens the config screen corresponding to the specified mod id
+
+### `registerTab()`
+Registers a tab for the specified mod id. 
+
+### `registerTab()`
+Unregisters a tab for the specified mod id. Can be a tab that has been registered explicitly (through `registerTab()`) or inexplicitly (through annotating a class with `@Config`)
