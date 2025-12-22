@@ -15,11 +15,27 @@ repositories {
 Then, add malilib and malilib-api as dependencies:
 ```groovy
 dependencies {
-    modImplementation "com.github.sakura-ryoko:malilib:LTS~1.21.5-SNAPSHOT"
-    modImplementation "com.github.kr1viah:malilib-api:master-SNAPSHOT"
-    annotationProcessor "com.github.kr1viah:malilib-api:master-SNAPSHOT"
+    modImplementation "com.github.sakura-ryoko:malilib:${project.malilib_version}"
+    modImplementation "com.github.kr1viah:malilib-api:${project.malilib_api_version}"
+    annotationProcessor "com.github.kr1viah:malilib-api:${project.malilib_api_version}"
 }
 ```
+Find the latest malilib and malilib api release matching your version to put in your gradle.properties:
+```
+version range                           : version name
+1.21   (inclusive) - 1.21.1  (inclusive): 1.21
+1.21.1 (exclusive) - 1.21.5  (inclusive): 1.21.5
+1.21.6 (inclusive) - 1.21.8  (inclusive): 1.21.8
+1.21.9 (inclusive) - 1.21.10 (inclusive): 1.21.10
+1.21.11                                 : 1.21.11
+```
+
+So, for 1.21.5, you'd put something like this in your gradle.properties:
+```
+malilib_version=1.21.5-3a531
+malilib_api_version=0.1.0+1.21.5
+```
+
 Lastly, add malilib and malilib-api to your fabric.mod.json under `depends`:
 ```json
     "malilib": "*",
