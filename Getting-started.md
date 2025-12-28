@@ -1,7 +1,5 @@
 # Installing
 
-Note: Currently only 1.21.5 is supported.
-
 First, you will need to add JitPack as a repository:
 ```groovy
 repositories {
@@ -16,8 +14,8 @@ Then, add malilib and malilib-api as dependencies:
 ```groovy
 dependencies {
     modImplementation "com.github.sakura-ryoko:malilib:${project.malilib_version}"
-    modImplementation "com.github.kr1viah:malilib-api:${project.malilib_api_version}"
-    annotationProcessor "com.github.kr1viah:malilib-api:${project.malilib_api_version}"
+    modImplementation "com.github.kr1viah.malilib-api:${project.malilib_api_version}"
+    annotationProcessor "com.github.kr1viah.malilib-api:${project.malilib_api_version}"
 }
 ```
 Find the latest malilib and malilib api release matching your version to put in your gradle.properties:
@@ -33,8 +31,9 @@ version range                           : version name
 So, for 1.21.5, you'd put something like this in your gradle.properties:
 ```
 malilib_version=1.21.5-3a531
-malilib_api_version=0.1.0+1.21.5
+malilib_api_version=malilib-api-1.21.5:0.1.1
 ```
+Generally, for malilib api follow `malilib-api-(minecaft version):(malilib api version)`
 
 Lastly, add malilib and malilib-api to your fabric.mod.json under `depends`:
 ```json
