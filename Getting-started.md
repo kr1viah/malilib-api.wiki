@@ -77,7 +77,7 @@ Malilib provides several config options:
 * Color lists (`ConfigColorList`)
   - A list of colors.
 * Locked lists (`ConfigLockedList`)
-* Option lists (`ConfigOptionList`)
+* Enums (`ConfigOptionList` or `ConfigCycle`, see [ConfigCycle](https://github.com/kr1viah/malilib-api/wiki/ConfigCycle))
 * String lists (`ConfigStringList` or `ConfigStringListPlus`)
   - A list of strings.
 
