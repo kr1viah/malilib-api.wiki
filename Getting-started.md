@@ -3,10 +3,8 @@
 First, you will need to add JitPack as a repository:
 ```groovy
 repositories {
-    maven {
-        name = "JitPack"
-        url = "https://jitpack.io"
-    }
+    maven { url = "https://jitpack.io/" }
+    maven { url = "https://repo.repsy.io/kr1v/maven/" }
 }
 ```
 
@@ -14,8 +12,8 @@ Then, add malilib and malilib-api as dependencies:
 ```groovy
 dependencies {
     modImplementation "com.github.sakura-ryoko:malilib:${project.malilib_version}"
-    modImplementation "com.github.kr1viah.malilib-api:${project.malilib_api_version}"
-    annotationProcessor "com.github.kr1viah.malilib-api:${project.malilib_api_version}"
+    modImplementation "net.kr1v:malilib-api:${project.malilib_api_version}"
+    annotationProcessor "net.kr1v:malilib-api:${project.malilib_api_version}"
 }
 ```
 Find the latest malilib and malilib api release matching your version to put in your gradle.properties:
@@ -31,7 +29,7 @@ version range                           : version name
 So, for 1.21.5, you'd put something like this in your gradle.properties:
 ```
 malilib_version=1.21.5-3a531
-malilib_api_version=malilib-api-1.21.5:0.1.1
+malilib_api_version=0.2.2-1.21.5
 ```
 Generally, for malilib api follow `malilib-api-(minecaft version):(malilib api version)`
 
