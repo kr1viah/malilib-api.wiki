@@ -39,8 +39,6 @@ Lastly, add malilib and malilib-api to your fabric.mod.json under `depends`:
     "malilib-api": "*"
 ```
 
-Note: the first time you reload gradle, it might take a while and even time out a few times. This is because JitPack might have to build MaLiLib/MaLiLib API which takes some time
-
 # Why Malilib?
 Malilib provides a fantastic keybind/hotkey system. The user can bind up to 5 keys to the same config. The user has the ability to:
 * Activate on press/release/both
