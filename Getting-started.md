@@ -1,6 +1,6 @@
 # Installing
 
-First, you will need to add JitPack as a repository:
+First, you will need to add these repositories:
 ```groovy
 repositories {
     maven { url = "https://jitpack.io/" }
