@@ -5,6 +5,7 @@ First, you will need to add these repositories:
 repositories {
     maven { url = "https://jitpack.io/" }
     maven { url = "https://repo.repsy.io/kr1v/maven/" }
+    maven { url = "https://maven.terraformersmc.com/releases/" }
 }
 ```
 
