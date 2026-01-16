@@ -96,7 +96,7 @@ By doing `BOOLEAN.getBooleanValue()`, or `INTEGER.getIntegerValue()`. Basically 
 ## Quickstart
 To get started, all you need is a single @Config class:
 ```java
-@Config("Malilib api test")
+@Config("malilib-api-test")
 public class ConfigClass) {
 }
 ```
@@ -112,7 +112,7 @@ And it will show up in game:
 You could do something like:
 ```java
 static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C", (keyAction, iKeybind) -> {
-    MalilibApi.openScreenFor("Malilib api test"); // opens the screen
+    MalilibApi.openScreenFor("malilib-api-test"); // opens the screen
     return true; // return true if pressing the hotkey did something, otherwise false.
 });
 ```
@@ -121,10 +121,9 @@ Then, pressing B and then C in game will open the config menu.
 ## Slow start
 If you want more control, you can do the following at mod init:
 ```java
-String modId = "mod-id"; // note: you should use the same string as in your @Config anotations
-MalilibApi.registerMod(modId, "Mod name", new ConfigHandler(modId), new InputHandler(modId));
+String modId = "mod-id"; // note: you need to use the same string as in your @Config anotations and in your fabric.mod.json
+MalilibApi.registerMod(modId, "Mod name"); // or any of the overloads
 ```
-Then, override any method in ConfigHandler (preferrably or `saveAdditionalData` or `loadAdditionalData`) or InputHandler.
 
 ## Examples
 
