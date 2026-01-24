@@ -30,7 +30,7 @@ version range                           : version name
 So, for 1.21.5, you'd put something like this in your gradle.properties:
 ```
 malilib_version=1.21.5-3a531
-malilib_api_version=0.2.2-1.21.5
+malilib_api_version=0.2.5-1.21.5
 ```
 Generally, for malilib api follow `(malilib api version)-(minecaft version)`
 
