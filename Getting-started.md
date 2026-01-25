@@ -127,7 +127,7 @@ Then, pressing B and then C in game will open the config menu.
 ## Slow start
 If you want more control, you can do the following at mod init:
 ```java
-String modId = "mod-id"; // note: you need to use the same string as in your @Config anotations and in your fabric.mod.json
+String modId = "mod-id"; // note: you need to use the same string as in your @Config annotations and in your fabric.mod.json
 MalilibApi.registerMod(modId, "Mod name"); // or any of the overloads
 ```
 
