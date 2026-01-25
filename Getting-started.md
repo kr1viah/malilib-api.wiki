@@ -83,9 +83,15 @@ Additionally, Malilib api provides some extras:
   - Button. Is not really a config type, but allows for things like batch resetting configs, or reloading something, or anything really.
 * Label (`ConfigLabel` or `@Label`)
   - Inserts a label.
+* ConfigObject 
+  - See https://github.com/kr1viah/malilib-api/wiki/ConfigObject
+* ConfigList
+  - List of IConfigBases. Yes that can stack.
+* ConfigPair
+  - A pair of configs next to each other.
 
 ### What's with the ...Plus classes?
-Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanPlus("Name")` to achieve the same thing.
+Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanHotkeyedPlus("Name")` to achieve the same thing.
 
 ### Why don't all configs have Plus classes?
 I haven't used them, so you probably don't either. That or they're too complex to have a Plus for (For example, where any preset default value doesn't make sense)
@@ -106,7 +112,7 @@ public static final ConfigBooleanPlus BOOLEAN = new ConfigBooleanPlus("Test bool
 ```
 And it will show up in game:
 
-<img width="812" height="210" alt="image" src="https://github.com/user-attachments/assets/e509364f-cdbf-4acb-b375-20f6c2427a18" />
+<img width="812" alt="image" src="https://github.com/user-attachments/assets/e509364f-cdbf-4acb-b375-20f6c2427a18" />
 
 ### But how do I open the config screen?
 You could do something like:
