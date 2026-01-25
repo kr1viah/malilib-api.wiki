@@ -46,6 +46,6 @@ static final ConfigHotkeyPlus PRINT_KEY = new ConfigHotkeyPlus("Print blocks", (
 
 In game:
 
-<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/c5aa5477-88e4-418a-82c8-a6882ca842fc" />
-<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/3717e888-99a3-4418-85c5-8c9a810b29eb" />
-<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/40f2c538-4eba-43fd-a064-dd3c30cb329f" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/c5aa5477-88e4-418a-82c8-a6882ca842fc" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/3717e888-99a3-4418-85c5-8c9a810b29eb" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/40f2c538-4eba-43fd-a064-dd3c30cb329f" />
