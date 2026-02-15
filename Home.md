@@ -1,44 +1,12 @@
 # Installing
 
-First, you will need to add these repositories:
-```groovy
-repositories {
-    maven { url = "https://jitpack.io/" }
-    maven { url = "https://repo.repsy.io/kr1v/maven/" }
-    maven { url = "https://maven.terraformersmc.com/releases/" }
-}
-```
-
-Then, add malilib and malilib-api as dependencies:
-```groovy
-dependencies {
-    modImplementation "com.github.sakura-ryoko:malilib:${project.malilib_version}"
-    modImplementation "net.kr1v:malilib-api:${project.malilib_api_version}"
-    annotationProcessor "net.kr1v:malilib-api:${project.malilib_api_version}"
-}
-```
-Find the latest malilib and malilib api release matching your version to put in your gradle.properties:
-```
-version range                           : version name
-1.21   (inclusive) - 1.21.1  (inclusive): 1.21
-1.21.1 (exclusive) - 1.21.5  (inclusive): 1.21.5
-1.21.6 (inclusive) - 1.21.8  (inclusive): 1.21.8
-1.21.9 (inclusive) - 1.21.10 (inclusive): 1.21.10
-1.21.11                                 : 1.21.11
-```
-
-So, for 1.21.5, you'd put something like this in your gradle.properties:
-```
-malilib_version=1.21.5-3a531
-malilib_api_version=0.2.5-1.21.5
-```
-Generally, for malilib api follow `(malilib api version)-(minecaft version)`
-
-Lastly, add malilib and malilib-api to your fabric.mod.json under `depends`:
+Add malilib and malilib-api to your fabric.mod.json under `depends`:
 ```json
     "malilib": "*",
     "malilib-api": "*"
 ```
+
+Then, read the [versions](https://github.com/kr1viah/malilib-api/wiki/Versions) page to see which maven repositories and malilib versions you need.
 
 # Why Malilib?
 Malilib provides a fantastic keybind/hotkey system. The user can bind up to 5 keys to the same config. The user has the ability to:
