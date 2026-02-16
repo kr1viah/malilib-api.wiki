@@ -13,5 +13,5 @@ Opens the config screen corresponding to the specified mod id
 ### `registerTab()`
 Registers a tab for the specified mod id. 
 
-### `registerTab()`
+### `unregisterTab()`
 Unregisters a tab for the specified mod id. Can be a tab that has been registered explicitly (through `registerTab()`) or inexplicitly (through annotating a class with `@Config`)
