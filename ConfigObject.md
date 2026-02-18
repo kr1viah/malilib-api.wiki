@@ -2,7 +2,7 @@
 
 ConfigObject is a class that makes adding simple new config types easier.
 
-Note: features like @Extras and @PopupConfig inside of classes used by a ConfigObject aren't supported. Just 'vanilla' fields.
+Note: @PopupConfig does not work. Use a nested ConfigObject instead.
 
 How to use:
 
