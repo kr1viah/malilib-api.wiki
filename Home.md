@@ -85,7 +85,7 @@ And it will show up in game:
 ### But how do I open the config screen?
 You could do something like:
 ```java
-static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C", (keyAction, iKeybind) -> {
+static final ConfigHotkeyPlus HOTKEY = new ConfigHotkeyPlus("Open gui", "B, C").setPressCallback((keyAction, iKeybind) -> {
     MalilibApi.openScreenFor("malilib-api-test"); // opens the screen
     return true; // return true if pressing the hotkey did something, otherwise false.
 });
