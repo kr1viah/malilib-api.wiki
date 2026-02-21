@@ -27,7 +27,7 @@ Add MaLiLib API to your dependencies, like so:
 ```groovy
 dependencies {
     modImplementation "net.kr1v:malilib-api:${project.malilib_api_version}"
-    annotationProcessor "net.kr1v:malilib-api:${project.malilib_api_version}"
+    annotationProcessor "net.kr1v:malilib-api-processor:1.0.0" // this version is unlikely to ever change, and if it does, this page will be updated accordingly
 }
 ```
 
