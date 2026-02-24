@@ -30,9 +30,8 @@ Malilib is in the middle of a rewrite. Also, this mod is not able to be used on 
 Note: if something doesn't have a description and it is not clear what it is, I also have no idea what it's for, and chances are you won't ever use it.
 
 Malilib provides several config options:
-* Booleans (`ConfigBoolean`)
-* Booleans with hotkey (`ConfigBooleanHotkeyed` or `ConfigBooleanPlus`)
-    - Note: if you use `ConfigBooleanPlus`, triggering the hotkey will automatically toggle the boolean value.
+* Booleans (`ConfigBoolean` or `ConfigBooleanPlus`)
+* Booleans with hotkey (`ConfigBooleanHotkeyed` or `ConfigBooleanHotkeyedPlus`)
 * Colors (`ConfigColor`)
 * Doubles (`ConfigDouble` or `ConfigDoublePlus`)
 * Floats (`ConfigFloat`)
@@ -56,7 +55,7 @@ Additionally, Malilib api provides some extras:
 * ConfigList
     - List of IConfigBases. Yes that can stack.
 * ConfigPair
-    - A pair of configs next to each other.
+    - A pair of configs next to each other. Yes that can stack. 
 
 ### What's with the ...Plus classes?
 Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanHotkeyedPlus("Name")` to achieve the same thing.
