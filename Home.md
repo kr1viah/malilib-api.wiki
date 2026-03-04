@@ -70,7 +70,7 @@ By doing `BOOLEAN.getBooleanValue()`, or `INTEGER.getIntegerValue()`. Basically 
 To get started, all you need is a single @Config class:
 ```java
 @Config("malilib-api-test")
-public class ConfigClass) {
+public class ConfigClass {
 }
 ```
 That's it! Now you can insert for example a ConfigBooleanPlus:
