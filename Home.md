@@ -75,7 +75,7 @@ public class ConfigClass {
 ```
 That's it! Now you can insert for example a ConfigBooleanPlus:
 ```java
-public static final ConfigBooleanPlus BOOLEAN = new ConfigBooleanPlus("Test boolean");
+public static final ConfigBooleanHotkeyedPlus BOOLEAN = new ConfigBooleanHotkeyedPlus("Test boolean");
 ```
 And it will show up in game:
 
