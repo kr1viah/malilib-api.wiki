@@ -15,3 +15,12 @@ Registers a tab for the specified mod id.
 
 ### `unregisterTab()`
 Unregisters a tab for the specified mod id. Can be a tab that has been registered explicitly (through `registerTab()`) or inexplicitly (through annotating a class with `@Config`)
+
+### `registerWidgetBasedConfigType()`
+Register a widget for a custom config type
+
+### `registerButtonBasedConfigType()`
+Register a button based widget for a custom config type
+
+### `unregisterCustomWidget()`
+Unregister a custom widget (If you for whatever reason need to)
