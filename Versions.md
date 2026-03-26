@@ -8,11 +8,7 @@ repositories {
 }
 ```
 
-Then, if you are on 1.21.11, add JitPack:
-
-`maven { url = "https://jitpack.io/" }`
-
-Otherwise, for 1.20.5 and newer, add Sakura-Ryoko's maven:
+Then, for 1.20.5 and newer, add Sakura-Ryoko's maven:
 
 `maven { url = "https://masa.dy.fi/maven/sakura-ryoko/" }`
 
@@ -33,6 +29,7 @@ dependencies {
 
 Then, in your gradle.properties file, add `malilib_api_version` according to this (replace `(latest version)` with the current latest MaLiLib API version):
 ```
+26.1:             (latest version)-26.1
 1.21.11:          (latest version)-1.21.11
 1.21.9 - 1.21.10: (latest version)-1.21.10
 1.21.6 - 1.21.8:  (latest version)-1.21.8
@@ -45,13 +42,13 @@ Then, in your gradle.properties file, add `malilib_api_version` according to thi
 1.20   - 1.20.1:  (latest version)-1.20.1
 1.18   - 1.19.4:  (latest version)-1.19.4
 1.17   - 1.17.1:  (latest version)-1.17.1
+1.16   - 1.16.5:  (latest version)-1.16.5
+1.14   - 1.15.2:  (latest version)-1.15.2
 ```
 
 # MaLiLib versions
 
-For 1.21.11, add `modImplementation "com.github.sakura-ryoko:malilib:1.21.11-0.27.5"` to your dependencies block
-
-For 1.20.5 through 1.21.10, look in [Sakura's maven](https://masa.dy.fi/maven/sakura-ryoko/fi/dy/masa/malilib/) and find a matching version.<br>
+For 1.20.5 through 26.1, look in [Sakura's maven](https://masa.dy.fi/maven/sakura-ryoko/fi/dy/masa/malilib/) and find a matching version.<br>
 For example, for 1.21.1 you would add `modImplementation "fi.dy.masa.malilib:malilib-fabric-1.21:0.21.10"` to your dependencies block
 
 For 1.20.4 and below, look in [Masa's maven](https://masa.dy.fi/maven/fi/dy/masa/malilib/) and find a matching version.<br>
