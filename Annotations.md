@@ -60,3 +60,6 @@ For example, the following code:
 Will add 5 ConfigBooleanPlus entries in between Test boolean and Test double.
 * `runAt`:
   - If "", will run at that point in the config (as above). If anything else, will look for all `@Marker`s in the same class and will run at that point in the config. Defaults to "".
+
+`@Hide` (Field annotation):
+Will hide it visually from the config menu, but will still be saved/loaded.
