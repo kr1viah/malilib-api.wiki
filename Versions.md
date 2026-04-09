@@ -16,6 +16,10 @@ For the others, add Masa's maven:
 
 `maven { url = "https://masa.dy.fi/maven/" }`
 
+For 1.21.11 and above, you will also need Fallen Breath's maven (for conditional mixin):
+
+`maven { url = "https://maven.fallenbreath.me/releases" }`
+
 # MaLiLib API versions
 
 Add MaLiLib API to your dependencies, like so:
