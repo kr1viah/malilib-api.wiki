@@ -58,7 +58,7 @@ Additionally, Malilib api provides some extras:
     - A pair of configs next to each other. Yes that can stack. 
 
 ### What's with the ...Plus classes?
-Instead of doing `new ConfigBooleanHotkeyed("Name", true, "")` you can do `new ConfigBooleanHotkeyedPlus("Name")` to achieve the same thing.
+The ...Plus classes provide extra convenience constructors and methods, and the methods and constructors available in them are guaranteed to be consistent across Minecraft versions.
 
 ### Why don't all configs have Plus classes?
 I haven't used them, so you probably don't either. That or they're too complex to have a Plus for (For example, where any preset default value doesn't make sense)
