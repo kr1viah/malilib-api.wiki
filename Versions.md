@@ -33,7 +33,8 @@ dependencies {
 
 Then, in your gradle.properties file, add `malilib_api_version` according to this (replace `(latest version)` with the current latest MaLiLib API version):
 ```
-26.1:             (latest version)-26.1
+26.2:             (latest version)-26.2
+26.1   - 26.1.2:  (latest version)-26.1
 1.21.11:          (latest version)-1.21.11
 1.21.9 - 1.21.10: (latest version)-1.21.10
 1.21.6 - 1.21.8:  (latest version)-1.21.8
